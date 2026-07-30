@@ -1,0 +1,6 @@
+{
+  "name": "RakshakAI",
+  "description": "AI-Powered Digital Fraud Detection Platform for SMS, Phishing URLs, UPI Scams, and Fake Payment Screenshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
